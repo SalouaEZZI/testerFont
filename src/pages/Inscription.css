@@ -1,0 +1,132 @@
+/* Arrière-plan avec un dégradé */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #e0f7fa, #b2e3e7);
+  min-height: 100vh;
+}
+
+/* Conteneur principal */
+.inscription-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* Carte de formulaire en verre */
+.inscription-form {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  padding: 40px;
+  max-width: 420px;
+  width: 100%;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.inscription-form h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #2f9ba3;
+}
+
+/* Champs */
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #333333;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 12px;
+  font-size: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: all 0.3s;
+}
+
+.form-group input:focus {
+  border-color: #248baa;
+  box-shadow: 0 0 0 3px rgba(142, 36, 170, 0.1);
+}
+
+/* Bouton */
+.btn-inscrire {
+  width: 100%;
+  padding: 14px;
+  background-color: #1a8598;
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-inscrire:hover {
+  background-color: #1b819a;
+}
+
+/* Erreurs */
+.error {
+  color: #d32f2f;
+  font-size: 13px;
+  margin-top: 5px;
+  display: block;
+}
+
+/* Confirmation après inscription */
+.confirmation {
+  background-color: white;
+  padding: 50px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  animation: fadeIn 0.4s ease;
+}
+
+.confirmation h2 {
+  color: #43a047;
+  margin-bottom: 15px;
+}
+
+/* Animation d’apparition */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.checkbox-group {
+  margin-top: 15px;
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+}
+
+.checkbox-label {
+  cursor: pointer;
+  color: #57bab4;
+}
+
+.checkbox-label input {
+  transform: scale(1.2);
+  margin-right: 8px;
+  accent-color: #57bab4;
+}

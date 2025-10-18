@@ -1,0 +1,28 @@
+.profil-container {
+  max-width: 400px;
+  margin: 60px auto;
+  padding: 30px;
+  background-color: #f7f9fc;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.profil-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #0072ff;
+}
+
+.profil-form .form-group {
+  margin-bottom: 15px;
+}
+
+.profil-form input {
+  width: 100%;
+  padding: 10px;
+}
+
+.error {
+  color: red;
+  font-size: 0.9rem;
+}

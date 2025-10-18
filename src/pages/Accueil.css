@@ -1,0 +1,178 @@
+/* Général */
+.accueil-page {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+/* Titres */
+.slogan,
+.accueil-header h2 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-top: 20px;
+  color: #0aa492;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.accueil-header h1,
+.accueil-header h2 {
+  margin: 10px 0;
+}
+
+/* 🖼️ Diaporama avec images changeantes */
+.image-container {
+  margin-top: 30px;
+  width: 100%;
+  height: 400px;
+  overflow: hidden;
+  position: relative;
+}
+
+.main-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 0;
+}
+
+.main-image.active {
+  opacity: 1;
+  z-index: 2;
+}
+
+.fade {
+  animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0.3;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* 🖼️ Section avec deux images côte à côte */
+.section1 {
+  display: flex;
+  gap: 10px;
+  margin-top: 30px;
+}
+
+.section1 img {
+  width: 50%;
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.section1 img:hover {
+  transform: scale(1.03);
+}
+
+/* 🖼️ Promotions en plein écran */
+.promotions-full {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.promo-banner {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.promo-banner:hover {
+  transform: scale(1.02);
+}
+
+/* 🏬 Boutiques officielles */
+.official-brands {
+  margin-top: 60px;
+  padding: 40px 20px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+  text-align: center;
+}
+
+.official-brands h3 {
+  font-size: 24px;
+  color: #0aa492;
+  margin-bottom: 30px;
+}
+
+.brands-logos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+
+.brands-logos img {
+  width: 120px;
+  height: auto;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.brands-logos img:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+  .section1 {
+    flex-direction: column;
+  }
+
+  .section1 img {
+    width: 100%;
+  }
+}
+/* ✨ Animation fade-in au scroll */
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.8s ease;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* 🖼 Zoom on hover */
+.promo-img:hover,
+.promo-banner:hover {
+  transform: scale(1.05);
+  transition: transform 0.4s ease;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+}
+
+/* ✨ Apparition douce des logos */
+.brand-logo {
+  opacity: 0;
+  transform: scale(0.9);
+  transition: all 0.8s ease;
+}
+.brand-logo.visible {
+  opacity: 1;
+  transform: scale(1);
+}

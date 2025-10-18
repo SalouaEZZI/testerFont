@@ -1,0 +1,125 @@
+.paiement-container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 40px 20px;
+  font-family: 'Segoe UI', sans-serif;
+  color: #333;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #0aa492;
+}
+
+.paiement-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: space-between;
+}
+
+.paiement-form {
+  flex: 1;
+  min-width: 320px;
+  background: #fefefe;
+  padding: 25px 30px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  transition: all 0.3s ease;
+}
+
+.paiement-form h4 {
+  margin-bottom: 20px;
+  color: #444;
+}
+
+.form-group {
+  margin-bottom: 18px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+input, select {
+  padding: 10px;
+  font-size: 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  transition: 0.3s;
+}
+
+input:focus, select:focus {
+  border-color: #0aa492;
+  outline: none;
+  box-shadow: 0 0 3px rgba(10, 164, 146, 0.4);
+}
+
+.form-row {
+  display: flex;
+  gap: 15px;
+}
+
+.checkbox label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+}
+
+.btn-payer {
+  padding: 12px 20px;
+  background-color: #0aa492;
+  color: #fff;
+  border: none;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background-color 0.3s ease;
+}
+
+.btn-payer:hover {
+  background-color: #088f7d;
+}
+
+.panier-summary {
+  flex: 0.8;
+  min-width: 280px;
+  background: #f8f8f8;
+  padding: 25px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.panier-summary ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 10px 0;
+}
+
+.panier-summary li {
+  padding: 8px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.panier-summary p {
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+.confirmation {
+  text-align: center;
+  background-color: #e8f9f5;
+  border: 1px solid #b2dfdb;
+  padding: 50px;
+  border-radius: 10px;
+  color: #0aa492;
+  font-size: 18px;
+  margin-top: 20px;
+}

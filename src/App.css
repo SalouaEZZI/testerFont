@@ -28,6 +28,7 @@
   color: #61dafb;
 }
 
+
 @keyframes App-logo-spin {
   from {
     transform: rotate(0deg);
@@ -36,3 +37,12 @@
     transform: rotate(360deg);
   }
 }
+.main-content {
+  display: flex;
+}
+
+.content-area {
+  flex: 1;
+  background-color: rgb(229, 231, 230);
+}
+

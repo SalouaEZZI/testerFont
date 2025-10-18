@@ -1,0 +1,124 @@
+/* 🌟 Sidebar Catégories - Design Amélioré */
+.categorie-list {
+  width: 270px;
+  background: rgba(255, 255, 255, 0.8);
+  padding: 30px 20px;
+  border-right: 1px solid rgba(0, 0, 0, 0.05);
+  height: 100vh;
+  position: fixed;
+  top: 70px;
+  left: 0;
+  overflow-y: auto;
+  font-family: 'Segoe UI', sans-serif;
+  backdrop-filter: blur(10px); /* effet de flou */
+  box-shadow: 5px 0 20px rgba(0, 0, 0, 0.08);
+  border-top-right-radius: 20px;
+  border-bottom-right-radius: 20px;
+  transition: all 0.4s ease-in-out;
+  z-index: 100;
+}
+
+/* 🌈 Titre */
+.categorie-list h5 {
+  margin-bottom: 25px;
+  color: #00334d;
+  font-size: 24px;
+  font-weight: 800;
+  border-bottom: 2px solid #00bcd4;
+  padding-bottom: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* 🗂️ Liste */
+.categorie-list ul {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+/* 🔸 Catégorie principale */
+.category-title {
+  padding: 14px 16px;
+  cursor: pointer;
+  border-radius: 10px;
+  background-color: #f0f9ff;
+  font-weight: 600;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #1a1a1a;
+  margin-bottom: 12px;
+  box-shadow: inset 2px 2px 6px #dbe9f1, inset -2px -2px 6px #ffffff;
+  transition: all 0.3s ease;
+}
+
+.category-title:hover {
+  background-color: #d4f1ff;
+  color: #0077b6;
+  transform: translateX(4px);
+  box-shadow: 0 4px 12px rgba(0, 123, 255, 0.15);
+}
+
+/* 🔽 Flèche */
+.arrow {
+  font-size: 13px;
+  color: #0077b6;
+  transition: transform 0.3s ease;
+}
+
+.category-title:hover .arrow {
+  transform: rotate(90deg);
+}
+
+/* 🔹 Sous-catégories */
+.sub-list {
+  margin-left: 20px;
+  margin-top: 5px;
+  padding-left: 15px;
+  border-left: 2px dashed #00acc1;
+  animation: fadeIn 0.4s ease-in-out;
+  opacity: 0.95;
+}
+
+.sub-item {
+  padding: 6px 0;
+  font-size: 15px;
+  color: #444;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  position: relative;
+  padding-left: 10px;
+}
+
+.sub-item::before {
+  content: '▪';
+  color: #00bcd4;
+  font-size: 14px;
+  position: absolute;
+  left: 0;
+  top: 6px;
+}
+
+.sub-item:hover {
+  color: #0072ff;
+  text-decoration: underline;
+  padding-left: 15px;
+  font-weight: 500;
+}
+
+/* ✨ Animation douce */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateX(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+.category-title svg {
+  margin-right: 8px;
+  color: #0072ff;
+}

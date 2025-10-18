@@ -1,0 +1,110 @@
+/* 🎨 Palette personnalisée */
+:root {
+  --main-color: #00c6ff;
+  --accent-color: #0072ff;
+  --pink-color: #fc73b7;
+  --dark-color: #000;
+  --teal-light: rgba(0, 128, 128, 0.1);
+}
+
+/* 🌈 Navbar dégradée */
+.custom-navbar {
+  background: linear-gradient(90deg, #09ad9d, #3dcad7, #43c4fc); 
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  position: sticky;
+  top: 0;
+}
+
+/* 🖼️ Logo */
+.logo {
+  height: 40px;
+  width: auto;
+  border-radius: 4px;
+}
+
+/* 🖋️ Titre MaPara stylisé */
+.text-noir {
+  color: var(--dark-color);
+}
+
+.text-gradient {
+  background: linear-gradient(to right, var(--main-color), var(--accent-color)); 
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+  font-weight: bold;
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.8rem;
+}
+
+/* 🧭 Liens navbar */
+.nav-link {
+  color: var(--dark-color); 
+  font-weight: 500;
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.nav-link:hover {
+  background-color: var(--teal-light); 
+  color: var(--accent-color); 
+  text-decoration: underline;
+}
+
+/* 🔍 Champ de recherche */
+input.form-control {
+  width: 500px; 
+  padding: 0.375rem 0.75rem; 
+  justify-content: center;
+  
+}
+/* Réduit et stylise le champ de recherche */
+.custom-search-input {
+  max-width: 300px;
+  font-size: 0.9rem;
+  padding: 0.4rem 0.6rem;
+}
+
+/* Accent color au focus */
+input.form-control:focus {
+  border-color: var(--accent-color);
+  box-shadow: 0 0 0 0.15rem rgba(0, 114, 255, 0.25);
+}
+
+
+/* 🔘 Bouton recherche */
+.btn-primary {
+  background-color: var(--pink-color);
+  border: none;
+  font-weight: 500;
+  transition: background 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #ff4fa0;
+}
+
+/* ❤️ Bouton wishlist */
+.btn-outline-danger {
+  border: 1.5px solid red;
+  color: red;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-danger:hover {
+  background-color: rgba(255, 0, 0, 0.1);
+}
+
+/* 🛒 Bouton panier */
+.btn-outline-secondary {
+  border: 1.5px solid #666;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-secondary:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+}

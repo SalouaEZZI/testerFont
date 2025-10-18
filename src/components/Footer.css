@@ -1,0 +1,41 @@
+.footer {
+  /* background: linear-gradient(to right, #0072ff, #00c6ff); dégradé bleu */
+  background-color: #0aa492; ;
+  color: white;
+  padding: 30px 0;
+  text-align: center;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.footer h4 {
+  margin-bottom: 10px;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.footer p {
+  margin: 5px 0;
+}
+
+.footer-links {
+  margin: 15px 0;
+}
+
+.footer-links a {
+  margin: 0 10px;
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #10229c;
+}
+
+.footer-copy {
+  margin-top: 20px;
+  font-size: 14px;
+  opacity: 0.8;
+}
